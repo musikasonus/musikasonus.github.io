@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07050d">
+<meta name="description" content="Musika: 30 audiovisual stories spanning progressive rock, space journeys, Midnight Metro, jazz and instrumental grooves.">
+<title>Musika · 30 Stories Told Through Music</title>
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07050d;--text:#f9f7ff;--muted:#afa8bc;--line:rgba(255,255,255,.12);--pink:#ff4fd8;--violet:#8a5cff;--cyan:#4de8ff;--gold:#ffd166;--radius:26px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 20% 5%,rgba(138,92,255,.2),transparent 25%),radial-gradient(circle at 86% 15%,rgba(255,79,216,.13),transparent 24%),radial-gradient(circle at 50% 90%,rgba(77,232,255,.08),transparent 28%),var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.26;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E");mix-blend-mode:soft-light}a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{width:min(1320px,calc(100% - 42px));margin:auto}.glow{position:fixed;width:430px;height:430px;border-radius:50%;background:radial-gradient(circle,rgba(255,79,216,.12),transparent 66%);transform:translate(-50%,-50%);pointer-events:none;z-index:0}
+header{position:fixed;inset:0 0 auto;z-index:40;border-bottom:1px solid transparent;transition:.25s}header.scrolled{background:rgba(7,5,13,.74);backdrop-filter:blur(20px);border-color:rgba(255,255,255,.09)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font-family:"Space Grotesk";font-weight:700;letter-spacing:-.04em}.brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),var(--violet) 54%,var(--cyan));box-shadow:0 12px 35px rgba(138,92,255,.38);transform:rotate(-6deg)}.brand-mark svg{width:24px}.navlinks{display:flex;gap:26px;color:#c9c2d4;font-size:.9rem;font-weight:700}.navlinks a:hover{color:white}.subscribe,.primary,.ghost{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;border:1px solid transparent;font-weight:800;cursor:pointer;transition:.2s}.subscribe{padding:12px 17px;background:#fff;color:#0a0711}.subscribe:hover,.primary:hover,.ghost:hover{transform:translateY(-2px)}
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 68px;position:relative;isolation:isolate}.hero-bg{position:absolute;inset:0;z-index:-3;overflow:hidden}.hero-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(1.22) contrast(1.09);transform:scale(1.04);animation:hero 18s ease-in-out infinite alternate}@keyframes hero{to{transform:scale(1.12)}}.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,5,13,.97),rgba(7,5,13,.7) 42%,rgba(7,5,13,.18) 75%),linear-gradient(0deg,var(--bg),rgba(7,5,13,.22) 43%,rgba(7,5,13,.34))}.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.52fr);gap:68px;align-items:end}.kicker{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(7,5,13,.46);backdrop-filter:blur(12px);font-size:.73rem;font-weight:900;letter-spacing:.17em;text-transform:uppercase}.pulse{width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 0 rgba(255,79,216,.55);animation:pulse 1.8s infinite}@keyframes pulse{70%{box-shadow:0 0 0 11px transparent}}h1,h2,h3{font-family:"Space Grotesk"}h1{font-size:clamp(4rem,8.2vw,8.4rem);line-height:.84;letter-spacing:-.078em;margin:25px 0 24px;max-width:980px}h1 span{display:block;color:transparent;background:linear-gradient(100deg,#fff 3%,#ddd0ff 35%,#ff79df 68%,#5eeaff);background-clip:text}.hero-copy{max-width:690px;color:#c6bfd1;font-size:clamp(1rem,1.45vw,1.17rem);line-height:1.72}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:33px}.primary{padding:16px 23px;background:linear-gradient(135deg,var(--pink),var(--violet));box-shadow:0 18px 52px rgba(138,92,255,.36);color:white}.ghost{padding:16px 23px;background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);backdrop-filter:blur(12px);color:white}.feature{padding:17px;background:rgba(9,7,16,.56);border:1px solid rgba(255,255,255,.17);border-radius:27px;backdrop-filter:blur(18px);box-shadow:0 30px 90px rgba(0,0,0,.46)}.feature-img{aspect-ratio:16/9;border-radius:18px;overflow:hidden;position:relative}.feature-img img{width:100%;height:100%;object-fit:cover}.feature-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.62),transparent 60%)}.feature .play{left:17px;right:auto}.feature-meta{padding:16px 4px 4px}.feature-meta small{font-weight:900;letter-spacing:.14em;color:#e8dafa}.feature-meta h3{margin:8px 0 4px;font-size:1.22rem}.feature-meta span{color:var(--muted);font-size:.87rem}.ticker{overflow:hidden;border-block:1px solid var(--line);background:rgba(255,255,255,.025)}.ticker-track{display:flex;gap:40px;width:max-content;padding:15px 0;animation:marquee 33s linear infinite;text-transform:uppercase;font-family:"Space Grotesk";font-size:.73rem;font-weight:700;letter-spacing:.12em;color:#c9c2d4}.ticker-track span:before{content:"✦";color:var(--pink);margin-right:40px}@keyframes marquee{to{transform:translateX(-50%)}}
+.collection{padding:108px 0 100px}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:32px}.label{color:var(--cyan);font-size:.73rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(2.7rem,5vw,4.7rem);line-height:.95;letter-spacing:-.065em;margin:11px 0 0}.section-note{max-width:460px;color:var(--muted);line-height:1.7}.controls{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 30px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:rgba(255,255,255,.035);color:#c8c1d1;border-radius:999px;padding:10px 15px;font-size:.79rem;font-weight:800;cursor:pointer}.filter:hover,.filter.active{color:white;background:rgba(255,255,255,.11);border-color:rgba(255,255,255,.28)}.searchbox{position:relative;min-width:260px}.searchbox input{width:100%;border:1px solid var(--line);background:rgba(255,255,255,.045);color:white;border-radius:999px;padding:11px 16px 11px 39px;outline:none}.searchbox svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:16px;opacity:.65}.counter{margin:0 0 20px;color:#8f889b;font-size:.82rem;font-weight:700}.video-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:19px}.video-card{grid-column:span 4;position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:rgba(255,255,255,.047);transition:transform .32s,border-color .32s,box-shadow .32s;isolation:isolate}.video-card:first-child,.video-card:nth-child(2){grid-column:span 6}.video-card:hover{transform:translateY(-7px);border-color:rgba(255,255,255,.3);box-shadow:0 28px 75px rgba(0,0,0,.4)}.card-hit{position:absolute;inset:0;z-index:2}.thumb-wrap{height:225px;position:relative;overflow:hidden}.video-card:first-child .thumb-wrap,.video-card:nth-child(2) .thumb-wrap{height:290px}.thumb-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .7s,filter .35s}.video-card:hover img{transform:scale(1.07);filter:saturate(1.2)}.thumb-wrap:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,5,13,.88),transparent 58%)}.card-number{position:absolute;top:15px;right:16px;z-index:3;font-family:"Space Grotesk";font-size:.8rem;font-weight:800;color:rgba(255,255,255,.72)}.badge{position:absolute;left:15px;top:15px;z-index:3;padding:8px 10px;border-radius:999px;background:rgba(5,4,10,.68);border:1px solid rgba(255,255,255,.17);backdrop-filter:blur(10px);font-size:.63rem;font-weight:900;letter-spacing:.12em}.play{position:absolute;right:17px;bottom:16px;z-index:4;width:52px;height:52px;border:0;border-radius:50%;background:white;color:#110b19;display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 34px rgba(0,0,0,.36);transition:.2s}.play:hover{transform:scale(1.09)}.play svg{width:20px;fill:currentColor}.card-body{padding:20px 21px 23px}.micro{display:flex;justify-content:space-between;color:#8f889b;font-size:.67rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.card-body h3{font-size:1.28rem;letter-spacing:-.035em;margin:11px 0 4px}.subtitle{color:#c4bdcd;font-size:.84rem;font-weight:700}.card-body p{color:var(--muted);font-size:.86rem;line-height:1.57;margin:15px 0 19px}.open-label{color:#eee9f7;font-size:.8rem;font-weight:800}.open-label b{color:var(--pink)}.video-card.hidden{display:none}.empty{display:none;text-align:center;color:var(--muted);padding:60px;border:1px dashed var(--line);border-radius:24px}.empty.show{display:block}
+.long-section{padding:30px 0 118px}.long-card{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:38px;min-height:520px;display:flex;align-items:flex-end;background:#0b0812}.long-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.2)}.long-card:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,5,13,.96),rgba(7,5,13,.66) 48%,rgba(7,5,13,.14)),linear-gradient(0deg,rgba(7,5,13,.92),transparent 55%)}.long-content{position:relative;z-index:2;padding:clamp(34px,6vw,76px);max-width:770px}.long-content h2{font-size:clamp(3rem,6vw,5.6rem);line-height:.9;letter-spacing:-.07em;margin:14px 0 22px}.long-content p{color:#c8c1d1;line-height:1.75;max-width:630px}.stats{display:flex;gap:24px;flex-wrap:wrap;margin:24px 0 30px}.stat strong{display:block;font-family:"Space Grotesk";font-size:1.45rem}.stat span{font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.final{text-align:center;padding:12px 0 125px}.orb{width:90px;height:90px;margin:0 auto 28px;border-radius:29px;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),var(--violet),var(--cyan));box-shadow:0 25px 75px rgba(138,92,255,.38);transform:rotate(-7deg)}.final h2{font-size:clamp(2.9rem,5vw,4.8rem);letter-spacing:-.065em;line-height:.94;max-width:900px;margin:0 auto 22px}.final p{color:var(--muted);max-width:600px;margin:0 auto 31px;line-height:1.7}footer{border-top:1px solid var(--line);padding:30px 0 42px;color:#8d8698;font-size:.8rem}.footer-row{display:flex;justify-content:space-between;gap:20px}.modal{position:fixed;inset:0;background:rgba(4,3,8,.86);backdrop-filter:blur(14px);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}.modal.open{display:flex}.modal-inner{width:min(1080px,100%);position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.17);background:#07050d;box-shadow:0 40px 120px rgba(0,0,0,.75)}.frame{aspect-ratio:16/9}.frame iframe{width:100%;height:100%;border:0}.close{position:absolute;right:13px;top:13px;z-index:3;width:45px;height:45px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.58);color:white;cursor:pointer}.reveal{opacity:0;transform:translateY(27px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:1000px){.navlinks{display:none}.hero-grid{grid-template-columns:1fr;gap:34px}.feature{max-width:560px}.video-card,.video-card:first-child,.video-card:nth-child(2){grid-column:span 6}.section-head{align-items:flex-start;flex-direction:column}.long-card:after{background:linear-gradient(0deg,rgba(7,5,13,.96),rgba(7,5,13,.4) 75%)}}
+@media(max-width:650px){.shell{width:min(100% - 24px,1320px)}.nav{height:69px}.brand span:last-child{font-size:.95rem}.subscribe{padding:10px 13px}.hero{padding-top:105px}.hero-bg:after{background:linear-gradient(0deg,var(--bg),rgba(7,5,13,.42) 62%,rgba(7,5,13,.5))}h1{font-size:clamp(3.4rem,17vw,5.6rem)}.actions{flex-direction:column}.primary,.ghost{width:100%}.collection{padding-top:82px}.controls{align-items:stretch}.searchbox{min-width:100%}.video-card,.video-card:first-child,.video-card:nth-child(2){grid-column:span 12}.thumb-wrap,.video-card:first-child .thumb-wrap,.video-card:nth-child(2) .thumb-wrap{height:auto;aspect-ratio:16/9}.long-card{min-height:600px;border-radius:28px}.footer-row{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header id="header"><div class="shell nav"><a class="brand" href="#top"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M9 18V6l11-2v11" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="white"/><circle cx="17" cy="15" r="3" fill="white"/></svg></span><span>MUSIKA</span></a><nav class="navlinks"><a href="#videos">30 videos</a><a href="#longplay">Long-form</a><a href="https://www.youtube.com/@Musikasound/videos" target="_blank" rel="noopener">Full channel</a></nav><a class="subscribe" href="https://www.youtube.com/@Musikasound?sub_confirmation=1" target="_blank" rel="noopener">Subscribe ↗</a></div></header>
+<main id="top">
+<section class="hero"><div class="hero-bg"><img src="https://i.ytimg.com/vi/LHGiAuXhIkU/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/LHGiAuXhIkU/hq720.jpg'" alt=""></div><div class="shell hero-grid"><div><div class="kicker"><span class="pulse"></span> 30 gateways · one musical universe</div><h1>Stories are not watched. <span>They are entered.</span></h1><p class="hero-copy">A visual selection of 30 Musika videos: progressive rock, space worlds, Midnight Metro, jazz, funk and instantly engaging short pieces.</p><div class="actions"><button class="primary js-play" data-video="LHGiAuXhIkU">▶ Play the grand journey</button><a class="ghost" href="#videos">Explore all 30 videos ↓</a></div></div><article class="feature reveal"><div class="feature-img"><img src="https://i.ytimg.com/vi/MwFbP5DtZOY/hq720.jpg" alt="Guitars in Space"><button class="play js-play" data-video="MwFbP5DtZOY" aria-label="Play Guitars in Space"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><div class="feature-meta"><small>LONG PLAY · 16:23</small><h3>Guitars in Space</h3><span>Progressive Rock Instrumental</span></div></article></div></section>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Progressive rock</span><span>Midnight Metro</span><span>Space journeys</span><span>Cinematic worlds</span><span>Late night jazz</span><span>Unplugged grooves</span><span>Progressive rock</span><span>Midnight Metro</span><span>Space journeys</span><span>Cinematic worlds</span><span>Late night jazz</span><span>Unplugged grooves</span></div></div>
+<section class="collection" id="videos"><div class="shell"><div class="section-head reveal"><div><div class="label">Curated selection</div><h2>30 videos.<br>30 different worlds.</h2></div><p class="section-note">Press the circular button to play without leaving the site. Click anywhere else on a card to open the video directly on YouTube.</p></div><div class="controls reveal"><div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="long">Long-form</button><button class="filter" data-filter="progressive">Progressive</button><button class="filter" data-filter="metro">Midnight Metro</button><button class="filter" data-filter="space">Space</button><button class="filter" data-filter="groove">Groove</button><button class="filter" data-filter="short">Shorts</button></div><label class="searchbox"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="2"/><path d="m16 16 4 4" stroke="white" stroke-width="2" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Search by title or style…" aria-label="Search videos"></label></div><div class="counter" id="counter">Showing 30 videos</div><div class="video-grid" id="grid"><article class="video-card reveal" data-category="long metro cinematic" data-search="midnight metro 20 stations · 20 sounds · 1 journey">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=LHGiAuXhIkU" target="_blank" rel="noopener" aria-label="Open Midnight Metro on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/LHGiAuXhIkU/hq720.jpg" alt="Thumbnail for Midnight Metro" onerror="this.src='https://i.ytimg.com/vi/LHGiAuXhIkU/hqdefault.jpg'">
+        <span class="card-number">01</span>
+        <span class="badge">FULL JOURNEY</span>
+        <button class="play js-play" data-video="LHGiAuXhIkU" aria-label="Play Midnight Metro">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Long play</span><span>Musika</span></div>
+        <h3>Midnight Metro</h3>
+        <div class="subtitle">20 stations · 20 sounds · 1 journey</div>
+        <p>The complete musical metro experience: twenty stations connected in one continuous cinematic journey.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="long progressive space" data-search="guitars in space progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=MwFbP5DtZOY" target="_blank" rel="noopener" aria-label="Open Guitars in Space on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/MwFbP5DtZOY/hq720.jpg" alt="Thumbnail for Guitars in Space" onerror="this.src='https://i.ytimg.com/vi/MwFbP5DtZOY/hqdefault.jpg'">
+        <span class="card-number">02</span>
+        <span class="badge">16:23 · LONG PLAY</span>
+        <button class="play js-play" data-video="MwFbP5DtZOY" aria-label="Play Guitars in Space">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>16:23</span><span>Musika</span></div>
+        <h3>Guitars in Space</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>Guitars, space atmospheres and progressive development in an extended piece made for immersive listening.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive cinematic animals" data-search="zoomusika progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=D0Vxdz7QBsw" target="_blank" rel="noopener" aria-label="Open ZooMusika on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/D0Vxdz7QBsw/hq720.jpg" alt="Thumbnail for ZooMusika" onerror="this.src='https://i.ytimg.com/vi/D0Vxdz7QBsw/hqdefault.jpg'">
+        <span class="card-number">03</span>
+        <span class="badge">ANIMAL UNIVERSE</span>
+        <button class="play js-play" data-video="D0Vxdz7QBsw" aria-label="Play ZooMusika">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>ZooMusika</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>A progressive-rock adventure where animal imagination becomes a cinematic spectacle.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive cinematic" data-search="the mechanical oracle progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=-iehqconmls" target="_blank" rel="noopener" aria-label="Open The Mechanical Oracle on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/-iehqconmls/hq720.jpg" alt="Thumbnail for The Mechanical Oracle" onerror="this.src='https://i.ytimg.com/vi/-iehqconmls/hqdefault.jpg'">
+        <span class="card-number">04</span>
+        <span class="badge">EDITOR’S PICK</span>
+        <button class="play js-play" data-video="-iehqconmls" aria-label="Play The Mechanical Oracle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>The Mechanical Oracle</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>Mechanical prophecy, analog mystery and a large-scale instrumental atmosphere.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive space" data-search="the guitarship progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=0B4iA6O6J3g" target="_blank" rel="noopener" aria-label="Open The Guitarship on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/0B4iA6O6J3g/hq720.jpg" alt="Thumbnail for The Guitarship" onerror="this.src='https://i.ytimg.com/vi/0B4iA6O6J3g/hqdefault.jpg'">
+        <span class="card-number">05</span>
+        <span class="badge">SPACE ROCK</span>
+        <button class="play js-play" data-video="0B4iA6O6J3g" aria-label="Play The Guitarship">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>The Guitarship</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>A small spacecraft, one guitar and the entire universe ahead.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive space cinematic" data-search="on time to ganymede progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=vj8YMRmsPqA" target="_blank" rel="noopener" aria-label="Open On Time to Ganymede on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/vj8YMRmsPqA/hq720.jpg" alt="Thumbnail for On Time to Ganymede" onerror="this.src='https://i.ytimg.com/vi/vj8YMRmsPqA/hqdefault.jpg'">
+        <span class="card-number">06</span>
+        <span class="badge">COSMIC JOURNEY</span>
+        <button class="play js-play" data-video="vj8YMRmsPqA" aria-label="Play On Time to Ganymede">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>On Time to Ganymede</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>A panoramic flight to Ganymede built from tension, melody and widescreen sound.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive space" data-search="starlight progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=Aj8I_aQ0ATs" target="_blank" rel="noopener" aria-label="Open Starlight on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/Aj8I_aQ0ATs/hq720.jpg" alt="Thumbnail for Starlight" onerror="this.src='https://i.ytimg.com/vi/Aj8I_aQ0ATs/hqdefault.jpg'">
+        <span class="card-number">07</span>
+        <span class="badge">COSMIC</span>
+        <button class="play js-play" data-video="Aj8I_aQ0ATs" aria-label="Play Starlight">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Starlight</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>A forgotten cosmic city where music is the last language shared between worlds.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive space cinematic" data-search="the eye of aether city progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=638aCicxkGk" target="_blank" rel="noopener" aria-label="Open The Eye of Aether City on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/638aCicxkGk/hq720.jpg" alt="Thumbnail for The Eye of Aether City" onerror="this.src='https://i.ytimg.com/vi/638aCicxkGk/hqdefault.jpg'">
+        <span class="card-number">08</span>
+        <span class="badge">AETHER CITY</span>
+        <button class="play js-play" data-video="638aCicxkGk" aria-label="Play The Eye of Aether City">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>The Eye of Aether City</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>A city suspended between metal and stars, watched over by an ancient eye.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive cinematic" data-search="the raven road progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=mLdkPkhBLw8" target="_blank" rel="noopener" aria-label="Open The Raven Road on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/mLdkPkhBLw8/hq720.jpg" alt="Thumbnail for The Raven Road" onerror="this.src='https://i.ytimg.com/vi/mLdkPkhBLw8/hqdefault.jpg'">
+        <span class="card-number">09</span>
+        <span class="badge">DARK TALE</span>
+        <button class="play js-play" data-video="mLdkPkhBLw8" aria-label="Play The Raven Road">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>The Raven Road</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>A forgotten highway, stardust and a raven guiding the final journey.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive fantasy" data-search="the nymph of the emerald chord progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=gbOk0aESuz8" target="_blank" rel="noopener" aria-label="Open The Nymph of the Emerald Chord on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/gbOk0aESuz8/hq720.jpg" alt="Thumbnail for The Nymph of the Emerald Chord" onerror="this.src='https://i.ytimg.com/vi/gbOk0aESuz8/hqdefault.jpg'">
+        <span class="card-number">10</span>
+        <span class="badge">FANTASY</span>
+        <button class="play js-play" data-video="gbOk0aESuz8" aria-label="Play The Nymph of the Emerald Chord">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>The Nymph of the Emerald Chord</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>An emerald forest, sleeping magic and a hidden chord transformed into a melodic tale.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive cinematic fantasy" data-search="six-fingered selene progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=wJbuSUlkaqM" target="_blank" rel="noopener" aria-label="Open Six-Fingered Selene on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/wJbuSUlkaqM/hq720.jpg" alt="Thumbnail for Six-Fingered Selene" onerror="this.src='https://i.ytimg.com/vi/wJbuSUlkaqM/hqdefault.jpg'">
+        <span class="card-number">11</span>
+        <span class="badge">MYSTIC</span>
+        <button class="play js-play" data-video="wJbuSUlkaqM" aria-label="Play Six-Fingered Selene">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Six-Fingered Selene</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>Jazz, progressive rock and nocturnal cinema surrounding an impossible figure.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive fantasy" data-search="fungus silvestris progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=YbU20E94Q1g" target="_blank" rel="noopener" aria-label="Open Fungus Silvestris on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/YbU20E94Q1g/hq720.jpg" alt="Thumbnail for Fungus Silvestris" onerror="this.src='https://i.ytimg.com/vi/YbU20E94Q1g/hqdefault.jpg'">
+        <span class="card-number">12</span>
+        <span class="badge">COSMIC FOREST</span>
+        <button class="play js-play" data-video="YbU20E94Q1g" aria-label="Play Fungus Silvestris">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Fungus Silvestris</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>Progressive rock, botanical fantasy and the strange magic of a night in the forest.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive space cinematic" data-search="the alien cowboy progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=teLjGtAI1EE" target="_blank" rel="noopener" aria-label="Open The Alien Cowboy on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/teLjGtAI1EE/hq720.jpg" alt="Thumbnail for The Alien Cowboy" onerror="this.src='https://i.ytimg.com/vi/teLjGtAI1EE/hqdefault.jpg'">
+        <span class="card-number">13</span>
+        <span class="badge">SPACE WESTERN</span>
+        <button class="play js-play" data-video="teLjGtAI1EE" aria-label="Play The Alien Cowboy">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>The Alien Cowboy</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>An impossible traveller reaches a lost town beneath a sky filled with stars.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive cinematic fantasy" data-search="echoes of atlantis progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=NGnAN7DEWiI" target="_blank" rel="noopener" aria-label="Open Echoes of Atlantis on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/NGnAN7DEWiI/hq720.jpg" alt="Thumbnail for Echoes of Atlantis" onerror="this.src='https://i.ytimg.com/vi/NGnAN7DEWiI/hqdefault.jpg'">
+        <span class="card-number">14</span>
+        <span class="badge">ATLANTIS</span>
+        <button class="play js-play" data-video="NGnAN7DEWiI" aria-label="Play Echoes of Atlantis">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Echoes of Atlantis</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>Submerged ruins, ancient echoes and an otherworldly instrumental exploration.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive animals cinematic" data-search="from beast to beauty progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=1oA5rvutrRk" target="_blank" rel="noopener" aria-label="Open From Beast to Beauty on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/1oA5rvutrRk/hq720.jpg" alt="Thumbnail for From Beast to Beauty" onerror="this.src='https://i.ytimg.com/vi/1oA5rvutrRk/hqdefault.jpg'">
+        <span class="card-number">15</span>
+        <span class="badge">METAMORPHOSIS</span>
+        <button class="play js-play" data-video="1oA5rvutrRk" aria-label="Play From Beast to Beauty">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>From Beast to Beauty</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>Evolution, desire and identity: every creature hides a soul, and every beauty conceals a beast.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="progressive concept" data-search="numbers progressive rock instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=dQTT8K1xtpI" target="_blank" rel="noopener" aria-label="Open Numbers on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/dQTT8K1xtpI/hq720.jpg" alt="Thumbnail for Numbers" onerror="this.src='https://i.ytimg.com/vi/dQTT8K1xtpI/hqdefault.jpg'">
+        <span class="card-number">16</span>
+        <span class="badge">CONCEPT</span>
+        <button class="play js-play" data-video="dQTT8K1xtpI" aria-label="Play Numbers">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Numbers</h3>
+        <div class="subtitle">Progressive Rock Instrumental</div>
+        <p>Patterns become rhythm and mathematics turns into an audiovisual story.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="metro ambient fantasy" data-search="celtic mist junction mystic celtic ambient journey">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=n--iB-R7mkw" target="_blank" rel="noopener" aria-label="Open Celtic Mist Junction on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/n--iB-R7mkw/hq720.jpg" alt="Thumbnail for Celtic Mist Junction" onerror="this.src='https://i.ytimg.com/vi/n--iB-R7mkw/hqdefault.jpg'">
+        <span class="card-number">17</span>
+        <span class="badge">MIDNIGHT METRO</span>
+        <button class="play js-play" data-video="n--iB-R7mkw" aria-label="Play Celtic Mist Junction">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Celtic Mist Junction</h3>
+        <div class="subtitle">Mystic Celtic Ambient Journey</div>
+        <p>Mist, harps and a Celtic station waiting at the edge of the known line.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="metro synthwave" data-search="synthwave terminal 80s retrowave neon ride">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=TMH1lXB_ZWA" target="_blank" rel="noopener" aria-label="Open Synthwave Terminal on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/TMH1lXB_ZWA/hq720.jpg" alt="Thumbnail for Synthwave Terminal" onerror="this.src='https://i.ytimg.com/vi/TMH1lXB_ZWA/hqdefault.jpg'">
+        <span class="card-number">18</span>
+        <span class="badge">MIDNIGHT METRO</span>
+        <button class="play js-play" data-video="TMH1lXB_ZWA" aria-label="Play Synthwave Terminal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Synthwave Terminal</h3>
+        <div class="subtitle">80s Retrowave Neon Ride</div>
+        <p>The future imagined by the past: neon, speed and retrowave pulses.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="metro rock" data-search="electric rock platform classic rock guitar ride">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=9-gP4Xg896Y" target="_blank" rel="noopener" aria-label="Open Electric Rock Platform on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/9-gP4Xg896Y/hq720.jpg" alt="Thumbnail for Electric Rock Platform" onerror="this.src='https://i.ytimg.com/vi/9-gP4Xg896Y/hqdefault.jpg'">
+        <span class="card-number">19</span>
+        <span class="badge">MIDNIGHT METRO</span>
+        <button class="play js-play" data-video="9-gP4Xg896Y" aria-label="Play Electric Rock Platform">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Electric Rock Platform</h3>
+        <div class="subtitle">Classic Rock Guitar Ride</div>
+        <p>A platform electrified by classic riffs and the energy of a night journey.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="metro gospel cinematic" data-search="gospel light station uplifting gospel instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=8JjjYWV1nQs" target="_blank" rel="noopener" aria-label="Open Gospel Light Station on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/8JjjYWV1nQs/hq720.jpg" alt="Thumbnail for Gospel Light Station" onerror="this.src='https://i.ytimg.com/vi/8JjjYWV1nQs/hqdefault.jpg'">
+        <span class="card-number">20</span>
+        <span class="badge">MIDNIGHT METRO</span>
+        <button class="play js-play" data-video="8JjjYWV1nQs" aria-label="Play Gospel Light Station">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Gospel Light Station</h3>
+        <div class="subtitle">Uplifting Gospel Instrumental</div>
+        <p>A luminous, elegant and emotional stop built around hope.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="metro cinematic" data-search="the final station epic cinematic metro finale">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=-LR3xlP_Aag" target="_blank" rel="noopener" aria-label="Open The Final Station on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/-LR3xlP_Aag/hq720.jpg" alt="Thumbnail for The Final Station" onerror="this.src='https://i.ytimg.com/vi/-LR3xlP_Aag/hqdefault.jpg'">
+        <span class="card-number">21</span>
+        <span class="badge">GRAND FINALE</span>
+        <button class="play js-play" data-video="-LR3xlP_Aag" aria-label="Play The Final Station">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>The Final Station</h3>
+        <div class="subtitle">Epic Cinematic Metro Finale</div>
+        <p>Every line and sound of Midnight Metro converges in an epic finale.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="metro groove latin" data-search="latin fire platform salsa · latin fire groove">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=-L87HemjodM" target="_blank" rel="noopener" aria-label="Open Latin Fire Platform on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/-L87HemjodM/hq720.jpg" alt="Thumbnail for Latin Fire Platform" onerror="this.src='https://i.ytimg.com/vi/-L87HemjodM/hqdefault.jpg'">
+        <span class="card-number">22</span>
+        <span class="badge">LATIN HEAT</span>
+        <button class="play js-play" data-video="-L87HemjodM" aria-label="Play Latin Fire Platform">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Latin Fire Platform</h3>
+        <div class="subtitle">Salsa · Latin Fire Groove</div>
+        <p>Brass, percussion and constant motion at a station fuelled by Latin fire.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="groove funk" data-search="own u tonight minneapolis sound">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=hSsGZ7bz14w" target="_blank" rel="noopener" aria-label="Open Own U Tonight on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/hSsGZ7bz14w/hq720.jpg" alt="Thumbnail for Own U Tonight" onerror="this.src='https://i.ytimg.com/vi/hSsGZ7bz14w/hqdefault.jpg'">
+        <span class="card-number">23</span>
+        <span class="badge">PURPLE GROOVE</span>
+        <button class="play js-play" data-video="hSsGZ7bz14w" aria-label="Play Own U Tonight">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Own U Tonight</h3>
+        <div class="subtitle">Minneapolis Sound</div>
+        <p>Electric nightlife, funk and an atmosphere inspired by the Minneapolis sound.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="jazz classic" data-search="stardust late night jazz ballad">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=L9kbgMqRXRo" target="_blank" rel="noopener" aria-label="Open Stardust on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/L9kbgMqRXRo/hq720.jpg" alt="Thumbnail for Stardust" onerror="this.src='https://i.ytimg.com/vi/L9kbgMqRXRo/hqdefault.jpg'">
+        <span class="card-number">24</span>
+        <span class="badge">AFTER HOURS</span>
+        <button class="play js-play" data-video="L9kbgMqRXRo" aria-label="Play Stardust">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Stardust</h3>
+        <div class="subtitle">Late Night Jazz Ballad</div>
+        <p>An intimate and elegant instrumental interpretation for listening after midnight.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="animals guitar ambient" data-search="bengal cat slow moments electric guitar journey">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=SjuyIHI93uw" target="_blank" rel="noopener" aria-label="Open Bengal Cat Slow Moments on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/SjuyIHI93uw/hq720.jpg" alt="Thumbnail for Bengal Cat Slow Moments" onerror="this.src='https://i.ytimg.com/vi/SjuyIHI93uw/hqdefault.jpg'">
+        <span class="card-number">25</span>
+        <span class="badge">SLOW MOMENTS</span>
+        <button class="play js-play" data-video="SjuyIHI93uw" aria-label="Play Bengal Cat Slow Moments">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Track</span><span>Musika</span></div>
+        <h3>Bengal Cat Slow Moments</h3>
+        <div class="subtitle">Electric Guitar Journey</div>
+        <p>A calm visual piece with electric guitar and the hypnotic presence of a Bengal cat.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="short jazz groove" data-search="la fin de la semaine electro-jazz pop">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=JmlAW9rtbrM" target="_blank" rel="noopener" aria-label="Open La fin de la semaine on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/JmlAW9rtbrM/hq720.jpg" alt="Thumbnail for La fin de la semaine" onerror="this.src='https://i.ytimg.com/vi/JmlAW9rtbrM/hqdefault.jpg'">
+        <span class="card-number">26</span>
+        <span class="badge">SHORT</span>
+        <button class="play js-play" data-video="JmlAW9rtbrM" aria-label="Play La fin de la semaine">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Short</span><span>Musika</span></div>
+        <h3>La fin de la semaine</h3>
+        <div class="subtitle">Electro-Jazz Pop</div>
+        <p>Electro-jazz pop celebrating the instant the working week ends and the night begins.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="short classical cinematic" data-search="golden embrace · the kiss viennese late romantic atmosphere">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=7ZtHcGbUMK4" target="_blank" rel="noopener" aria-label="Open Golden Embrace · The Kiss on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/7ZtHcGbUMK4/hq720.jpg" alt="Thumbnail for Golden Embrace · The Kiss" onerror="this.src='https://i.ytimg.com/vi/7ZtHcGbUMK4/hqdefault.jpg'">
+        <span class="card-number">27</span>
+        <span class="badge">ART + MUSIC</span>
+        <button class="play js-play" data-video="7ZtHcGbUMK4" aria-label="Play Golden Embrace · The Kiss">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Short</span><span>Musika</span></div>
+        <h3>Golden Embrace · The Kiss</h3>
+        <div class="subtitle">Viennese Late Romantic Atmosphere</div>
+        <p>A celebrated painting transformed into a Viennese late-Romantic musical atmosphere.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="short rock concept" data-search="call me rock&#x27;n&#x27;roll nokia 3310 rock version">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=FumO5C9RtCU" target="_blank" rel="noopener" aria-label="Open Call Me Rock&#x27;n&#x27;Roll on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/FumO5C9RtCU/hq720.jpg" alt="Thumbnail for Call Me Rock&#x27;n&#x27;Roll" onerror="this.src='https://i.ytimg.com/vi/FumO5C9RtCU/hqdefault.jpg'">
+        <span class="card-number">28</span>
+        <span class="badge">ICONIC REMIX</span>
+        <button class="play js-play" data-video="FumO5C9RtCU" aria-label="Play Call Me Rock&#x27;n&#x27;Roll">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Short</span><span>Musika</span></div>
+        <h3>Call Me Rock&#x27;n&#x27;Roll</h3>
+        <div class="subtitle">Nokia 3310 Rock Version</div>
+        <p>The sound of a legendary phone collides with electric guitars and straight-ahead rock.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="short rock acoustic" data-search="stringfire unplugged heavy instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=D9skFKuDNT4" target="_blank" rel="noopener" aria-label="Open Stringfire on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/D9skFKuDNT4/hq720.jpg" alt="Thumbnail for Stringfire" onerror="this.src='https://i.ytimg.com/vi/D9skFKuDNT4/hqdefault.jpg'">
+        <span class="card-number">29</span>
+        <span class="badge">UNPLUGGED HEAVY</span>
+        <button class="play js-play" data-video="D9skFKuDNT4" aria-label="Play Stringfire">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Short</span><span>Musika</span></div>
+        <h3>Stringfire</h3>
+        <div class="subtitle">Unplugged Heavy Instrumental</div>
+        <p>Acoustic strings, rhythmic attack and heavy energy without the need for amplifiers.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article><article class="video-card reveal" data-category="short groove funk" data-search="blorange groove unplugged funk instrumental">
+      <a class="card-hit" href="https://www.youtube.com/watch?v=YPRNIIvRY7U" target="_blank" rel="noopener" aria-label="Open Blorange Groove on YouTube"></a>
+      <div class="thumb-wrap">
+        <img loading="lazy" src="https://i.ytimg.com/vi/YPRNIIvRY7U/hq720.jpg" alt="Thumbnail for Blorange Groove" onerror="this.src='https://i.ytimg.com/vi/YPRNIIvRY7U/hqdefault.jpg'">
+        <span class="card-number">30</span>
+        <span class="badge">FUNK SHORT</span>
+        <button class="play js-play" data-video="YPRNIIvRY7U" aria-label="Play Blorange Groove">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-body">
+        <div class="micro"><span>Short</span><span>Musika</span></div>
+        <h3>Blorange Groove</h3>
+        <div class="subtitle">Unplugged Funk Instrumental</div>
+        <p>Bright, direct acoustic funk designed to hook the listener from the very first bar.</p>
+        <span class="open-label">Open on YouTube <b>↗</b></span>
+      </div>
+    </article></div><div class="empty" id="empty">No videos match this search.</div></div></section>
+<section class="long-section" id="longplay"><div class="shell"><article class="long-card reveal"><img src="https://i.ytimg.com/vi/LHGiAuXhIkU/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/LHGiAuXhIkU/hq720.jpg'" alt="Midnight Metro"><div class="long-content"><div class="label">Featured long-form experience</div><h2>Board the Midnight Metro.</h2><p>A continuous journey through twenty musical stations. Every stop changes style, setting and energy while preserving one visual and narrative identity.</p><div class="stats"><div class="stat"><strong>20</strong><span>stations</span></div><div class="stat"><strong>20</strong><span>sounds</span></div><div class="stat"><strong>1</strong><span>grand journey</span></div></div><button class="primary js-play" data-video="LHGiAuXhIkU">▶ Watch the complete journey</button></div></article></div></section>
+<section class="final"><div class="shell reveal"><div class="orb"><svg width="42" viewBox="0 0 24 24" fill="none"><path d="M9 18V6l11-2v11" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="white"/><circle cx="17" cy="15" r="3" fill="white"/></svg></div><h2>Your next favorite world is one click away.</h2><p>Enter the full channel, explore the catalog and subscribe to discover the next Musika stories.</p><a class="primary" href="https://www.youtube.com/@Musikasound?sub_confirmation=1" target="_blank" rel="noopener">Visit and subscribe on YouTube ↗</a></div></section>
+</main>
+<footer><div class="shell footer-row"><span>© 2026 Musika · One Story. Told in Music. Every Day.</span><span><a href="https://www.youtube.com/@Musikasound" target="_blank" rel="noopener">YouTube</a> · <a href="#top">Back to top ↑</a></span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video player"><div class="modal-inner"><button class="close" id="close" aria-label="Close">✕</button><div class="frame" id="frame"></div></div></div>
+<script>
+const header=document.getElementById('header');addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>18));
+const glow=document.querySelector('.glow');addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
+const modal=document.getElementById('modal'),frame=document.getElementById('frame');function closeModal(){modal.classList.remove('open');frame.innerHTML='';document.body.style.overflow=''}
+document.querySelectorAll('.js-play').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();frame.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.video}?autoplay=1&rel=0" title="Musika video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;modal.classList.add('open');document.body.style.overflow='hidden'}));
+document.getElementById('close').onclick=closeModal;modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const cards=[...document.querySelectorAll('.video-card')],filters=[...document.querySelectorAll('.filter')],search=document.getElementById('search'),counter=document.getElementById('counter'),empty=document.getElementById('empty');let active='all';
+function apply(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const okFilter=active==='all'||c.dataset.category.includes(active),okSearch=!q||c.dataset.search.includes(q);const show=okFilter&&okSearch;c.classList.toggle('hidden',!show);if(show)shown++});counter.textContent=`Showing ${shown} video${shown===1?'':'s'}`;empty.classList.toggle('show',shown===0)}
+filters.forEach(f=>f.onclick=()=>{filters.forEach(x=>x.classList.remove('active'));f.classList.add('active');active=f.dataset.filter;apply()});search.addEventListener('input',apply);
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script>
+</body></html>
